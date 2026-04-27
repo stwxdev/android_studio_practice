@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мій додаток</string>
+    <string name="label_name">Ім’я</string>
+    <string name="label_last_name">Прізвище</string>
+    <string name="button_submit">Надіслати</string>
+    <string name="label_age">Вік</string>
+    <string name="label_passport">Паспорт</string>
+
+    <string name="menu_title">Мої практичні роботи</string>
+    <string name="prac_1">Практична робота №1</string>
+    <string name="prac_2">Практична робота №2</string>
+    <string name="prac_3">Практична робота №3</string>
+    <string name="prac_4">Практична робота №4</string>
+    <string name="prac_5">Практична робота №5</string>
+    <string name="prac_6">Todo App</string>
+    <string name="prac_7">Практична робота №7</string>
+
+    <!-- Login -->
+    <string name="login_title">Авторизація</string>
+    <string name="login_subtitle">Увійдіть щоб керувати завданями</string>
+    <string name="btn_login_google">Увійти через Google</string>
+    <string name="btn_login_email">Увійти через Пошту</string>
+    <string name="action_logout">Вийти</string>
+
+    <!-- Todo App -->
+    <string name="title_my_tasks">Мої завдання</string>
+    <string name="msg_task_list_empty">Список завдань з\'явиться тут</string>
+    <string name="content_desc_add_task">Додати завдання</string>
+    <string name="hint_task_title">Назва завдання</string>
+    <string name="hint_task_description">Короткий опис</string>
+    <string name="btn_add_image">Додати зображення</string>
+    <string name="hint_add_subtask">Додати підзавдання</string>
+    <string name="btn_create_task">Створити</string>
+    <string name="title_create_task">Створити завдання</string>
+    <string name="title_task_info">Інформація про завдання</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/todo_nav"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/createItemFragment"
+        android:name="com.example.myapplication.todo_app.CreateItemFragment"
+        android:label="@string/title_create_task"
+        tools:layout="@layout/fragment_create_item" >
+        <action
+            android:id="@+id/action_createItemFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.myapplication.todo_app.HomeFragment"
+        android:label="@string/title_my_tasks"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_itemInfoFragment"
+            app:destination="@id/itemInfoFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_createItemFragment"
+            app:destination="@id/createItemFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/itemInfoFragment"
+        android:name="com.example.myapplication.todo_app.ItemInfoFragment"
+        android:label="@string/title_task_info"
+        tools:layout="@layout/fragment_item_info" >
+        <argument
+            android:name="taskId"
+            app:argType="string"
+            android:defaultValue="" />
+        <action
+            android:id="@+id/action_itemInfoFragment_to_homeFragment2"
+            app:destination="@id/homeFragment" />
+    </fragment>
+</navigation>
